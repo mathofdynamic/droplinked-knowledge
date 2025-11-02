@@ -1,0 +1,22 @@
+droplinked is a community-driven onchain commerce platform designed to help creators, merchants, brands and affiliates to sell, collaborate, and earn.
+
+At its core, droplinked enables onchain affiliate tracking, ensuring every sale has verifiable attribution and immediate payout. Affiliates, publishers, influencers and merchants are rewarded automatically, with no third-party tracking, no manual reporting.
+
+Beyond attribution, droplinked offers a full-stack commerce toolkit that streamlines business operations: from AI-powered storefront builders and automated payout engines to cross-chain payment integrations and global product listing tools. Manage your entire operation, product catalog, store front, orders and collaboration , in one unified platform.
+
+Our intelligent layer, what we call agentic commerce, adds automation across routine tasks: inventory updates, product visibility optimization, affiliate relationship management, freeing you to focus on growth instead of operations.
+
+Built to bridge both Web2 and Web3 commerce, droplinked supports traditional e-commerce workflows while unlocking blockchain-native opportunities: tokenized products, programmable incentives, global co-selling models and decentralized marketplaces.
+
+With droplinked, your store becomes a connected, self-running ecosystem, where ownership, collaboration and rewards are built into the network.
+
+Vision & Mission
+
+Vision: To create a future where commerce is transparent, automated and connected,  powered by real-time data and shared value onchain.
+
+Mission: To equip businesses with the tools and infrastructure they need to sell, collaborate and earn with full ownership, across both Web2 and Web3 environments.
+
+Why droplinked
+
+Traditional commerce and affiliate systems rely on closed data, delayed payouts and fragile tracking. droplinked replaces that with real-time attribution, programmable payouts and onchain verification, delivering a seamless way to build and grow in the new era of digital trade.
+

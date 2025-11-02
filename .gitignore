@@ -1,0 +1,36 @@
+# Output directories
+output/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Progress and temporary files
+progress.json
+*.tmp
+
+# Environment variables
+.env
+
+# Screenshots (if you want to exclude them from git)
+# output/screenshots/
+
